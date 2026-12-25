@@ -24,7 +24,7 @@ The number and identity of real consumers, the shared maintenance burden, and th
 
 No concrete adopter is confirmed by this documentation. Candidate consumer categories may include planning and scheduling products, resource-allocation tools, operational decision-support systems, and products with constrained scenario-analysis needs.
 
-A planned consumer mapping is not proof of adoption. Package entry requires at least two concrete consumers and explicit confirmation from the accountable maintainer.
+Potential users and consuming products remain unconfirmed. The intended audience, ownership, and relationship to other products require direct discovery.
 
 ## Reusable capability areas
 
@@ -63,7 +63,7 @@ The shared capability should provide reusable computation and traceable evidence
 ## What is not established yet
 
 This documentation does not select:
-- canonical package owner or repository home;
+- accountable product owner and long-term home;
 - two confirmed consumers or their adoption commitments;
 - supported optimization problem classes;
 - mathematical formulation or constraint language;
@@ -73,4 +73,4 @@ This documentation does not select:
 - technical architecture, data model, or delivery topology; or
 - any optimality, feasibility, performance, or business-outcome guarantee.
 
-These remain open discovery and package-governance topics.
+These remain open product, ownership, and delivery questions.
