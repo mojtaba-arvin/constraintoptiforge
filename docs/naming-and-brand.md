@@ -14,10 +14,10 @@ ConstraintOptiForge is the working identity currently used by this repository. I
 ## Naming observations
 
 - “Engine” is generic and may imply a standalone runtime or service.
-- A shared package should have an ownable root and separately named language packages if multiple SDKs are eventually required.
+- If a reusable package or SDK is eventually selected, its identifiers should be evaluated against the intended audiences and actual distribution surfaces.
 - The name should not imply replacement of established solver backends.
 - The product descriptor should communicate constrained optimization and scenario analysis without claiming automatic decision authority.
-- Package and module names should follow confirmed runtime and distribution needs, not be guessed from the repository slug.
+- Any future module or distribution identifiers should follow validated runtime and user needs, not be guessed from the repository slug.
 
 ## Alternative naming directions considered
 
@@ -50,7 +50,7 @@ The naming research retained these evaluation criteria and weights, but delibera
 | Clarity and discoverability | 15 | Preliminary assessment only. |
 | Concision and memorability | 10 | Preliminary assessment only. |
 | Future-proofing | 10 | Preliminary assessment only. |
-| Package/CLI portability | 10 | Distribution model and registry checks pending. |
+| Distribution portability | 10 | Distribution model and identifier checks pending. |
 | Pronunciation and typing | 5 | Intended-audience review pending. |
 | Preliminary brand/trademark risk | 10 | Trademark screening pending. |
 | **Total** | **100** | **Not scored.** |
