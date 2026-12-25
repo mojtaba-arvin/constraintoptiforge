@@ -21,7 +21,7 @@ The proposal suggests:
 2. **Scenario evaluation.** Compare alternatives under explicit inputs and assumptions.
 3. **Solver interoperability.** Provide interfaces to established backends rather than claiming to replace them.
 4. **Consumer-owned domain policy.** Domain objectives, constraints, and final decisions remain with consumers.
-5. **Package-first governance.** The preferred disposition is PACKAGE/EXTEND, not a standalone service absent proven need.
+5. **Unresolved delivery form.** Whether the capability belongs within an existing product, a reusable component, a service, or another form remains an open question.
 
 These are positioning hypotheses, not evidence of technical superiority or validated market differentiation.
 
