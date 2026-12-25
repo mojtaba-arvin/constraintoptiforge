@@ -1,8 +1,8 @@
-# Discovery and package validation
+# Discovery and validation
 
 ## Purpose
 
-This document records questions and proposed validation expectations that remain open for the ConstraintOptiForge shared optimization and simulation capability. It is not an approved package contract, architecture, or release gate.
+This document records questions and proposed validation expectations that remain open for the ConstraintOptiForge constrained-optimization and simulation capability concept. It is not an approved product specification, architecture, or release gate.
 
 ## Ownership and consumers
 
@@ -36,14 +36,14 @@ This document records questions and proposed validation expectations that remain
 - How should uncertainty and sensitivity be communicated?
 - What evaluation fixtures represent realistic consumer use cases?
 
-## Package governance
+## Ownership, consumers, and delivery form
 
-- Which programming languages and runtimes are actually required?
-- What stable input/output contract is common across confirmed consumers?
-- Which dependencies, compatibility guarantees, and deprecation policy are required?
-- Which conformance fixtures and consumer acceptance tests will validate behavior?
-- What versioning and release process can the accountable maintainer support?
-- Is a package truly the smallest suitable distribution form, or is extension of an existing owner preferable?
+- Who is accountable for the product concept and its long-term maintenance?
+- Which user groups and consuming products have a validated need?
+- What evidence would confirm distinct value rather than duplication?
+- Which delivery form best matches confirmed use cases, dependencies, lifecycle, and support needs?
+- What interfaces, compatibility expectations, and change-management practices would intended users require?
+- What evidence, if any, would justify a separately distributed component or independently operated service?
 
 ## Safety, privacy, and decision authority
 
@@ -74,6 +74,6 @@ Useful evidence may eventually include consumer-approved formulations, known fea
 
 ## Decisions intentionally left open
 
-No architecture or package implementation decision is established by this document. It does not choose mathematical modeling languages, solver backends, simulation engines, programming languages, runtimes, package registries, schemas, APIs, databases, deployment topology, or release processes.
+No architecture or implementation decision is established by this document. It does not choose mathematical modeling languages, solver backends, simulation engines, programming languages, runtimes, distribution registries, schemas, APIs, databases, deployment topology, or release processes.
 
-Those decisions should follow confirmed consumers, an accountable owner, package-entry criteria, and measurable conformance evidence rather than being inferred from this discovery note.
+Any future decisions should follow validated user needs, accountable ownership, and measurable evidence rather than being inferred from this discovery note.

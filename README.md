@@ -4,7 +4,7 @@
 
 ConstraintOptiForge documents a proposed shared capability for defining objectives, modeling constraints, evaluating scenarios, and returning reproducible, explainable trade-offs to consuming products.
 
-**Portfolio status: DEFER as a standalone product; PACKAGE/EXTEND by default.** The current plan treats optimization and simulation as shared capabilities. This repository documents the proposed boundary and package-entry criteria; it does not authorize a separate deployed service.
+**Product status: concept documentation.** Product ownership, intended consumers, and possible delivery forms remain open for discovery. This repository records the capability idea and research context; it does not establish a separate service, package, or implementation.
 
 ## Capability concept
 
@@ -22,9 +22,9 @@ These are proposed capability areas, not claims that solvers, simulations, packa
 
 Consuming products own domain objectives, domain-specific constraints, source data, business policy, interpretation of trade-offs, and final decisions. An optimization result is conditional on the supplied model and assumptions; it is not automatically feasible, globally optimal, or appropriate for a real-world action.
 
-## Package-first disposition
+## Open ownership and delivery questions
 
-The current portfolio decision is to defer a standalone repository or service and prefer packaging or extending the existing owner. Before a package is approved, it needs an accountable maintainer, at least two confirmed consumers, a stable versioned contract, dependency/runtime/compatibility policy, conformance tests, and evidence that a package is the smallest suitable distribution form.
+The intended users, accountable owner, relationship to existing products, and most suitable delivery form have not been established. Whether the capability belongs within an existing product, is distributed as a reusable component, or takes another form remains open. Any future decision should be supported by validated needs, ownership clarity, source permissions, and evidence from intended users.
 
 ## Current status
 
@@ -41,7 +41,7 @@ No architecture, solver backend, mathematical formulation, simulation method, da
 - [Capability scope](docs/product-scope.md)
 - [Competitive landscape](docs/competitive-landscape.md)
 - [Naming and brand research](docs/naming-and-brand.md)
-- [Discovery and package validation](docs/discovery-and-validation.md)
+- [Discovery and validation](docs/discovery-and-validation.md)
 
 ## Product description
 

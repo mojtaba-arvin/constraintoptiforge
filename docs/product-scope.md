@@ -4,7 +4,7 @@
 
 ConstraintOptiForge is a proposed shared capability for reusable objective/constraint modeling, constrained-optimization interfaces, scenario evaluation, and simulation support.
 
-It is not a domain-specific optimizer, a decision authority, or a replacement for established solver backends. The current portfolio disposition is **DEFER standalone repository; PACKAGE/EXTEND by default**.
+It is not a domain-specific optimizer, a decision authority, or a replacement for established solver backends. No standalone-service, package, or extension decision is established by this document.
 
 ## Proposed reusable capability areas
 
@@ -35,16 +35,14 @@ Future outputs should:
 
 These are expectations to validate, not measured properties or existing implementation guarantees.
 
-## Package entry criteria
+## Open ownership and delivery questions
 
-The shared capability should remain with an accountable existing owner unless all package-entry criteria are met:
-
-1. A named accountable maintainer and canonical repository home are assigned.
-2. At least two concrete consumers are identified and explicitly confirmed by the maintainer; planning mappings alone do not count.
-3. A stable versioned contract, dependency policy, supported runtimes, compatibility, and deprecation strategy are defined.
-4. Consumer-facing acceptance tests and conformance fixtures are available.
-5. Evidence shows that a package, SDK, adapter, or contract is the smallest suitable distribution form.
-6. A separate service is not proposed without evidence of an independent deployment and versioning lifecycle.
+- Who is accountable for the product concept and its long-term maintenance?
+- Which user groups and consuming products have a validated need?
+- What evidence would confirm distinct value rather than duplication?
+- Which delivery form best matches confirmed use cases, dependencies, lifecycle, and support needs?
+- What interfaces, compatibility expectations, and change-management practices would intended users require?
+- What evidence, if any, would justify a separately distributed component or independently operated service?
 
 ## Non-goals and boundaries
 
@@ -53,8 +51,8 @@ The shared capability should remain with an accountable existing owner unless al
 - **Not guaranteed global optimality.** Results depend on formulation, method, solver, and assumptions.
 - **Not guaranteed feasibility.** A model may be infeasible, incomplete, or outside supported conditions.
 - **Not an autonomous decision-maker.** Consumers retain approval and action authority.
-- **Not a proven deployed package.** This documentation does not establish implementation, adopters, conformance, or operational performance.
+- **Not a proven deployed capability.** This documentation does not establish implementation, adopters, conformance, or operational performance.
 
 ## Relationship to implementation
 
-This document does not prescribe a mathematical modeling language, solver, simulation engine, programming language, runtime, package registry, schema, API, database, deployment topology, or release process. Those choices require confirmed consumers and an accountable package owner.
+This document does not prescribe a mathematical modeling language, solver, simulation engine, programming language, runtime, package registry, schema, API, database, deployment topology, or release process. Those choices require validated user needs and accountable product ownership.
